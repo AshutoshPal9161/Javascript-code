@@ -1,0 +1,19 @@
+<html>
+<head>
+<title>Swap</title>
+</head>
+<body>
+</body>
+<script>
+var n,l=0;
+n=parseInt(prompt("Enter the No:"));
+if(n>1000){
+         var strNum=n.toString();
+      swap = strNum[strNum.length - 1] + strNum.slice(1, strNum.length - 1) + strNum[0];
+swapped=parseInt(swap)
+        document.write("<h4>"+"Before swap:  "+n+"<br/>"+"After the swap:  "+swapped+"</h4>")
+}else{
+  document.write("Please enter four digit number")
+}
+</script>
+</html>

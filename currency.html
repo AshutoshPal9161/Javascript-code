@@ -1,0 +1,36 @@
+<html>
+<head>
+<title> js example</title>
+</head>
+<body>
+<script>
+var val;
+var Inr=parseInt(prompt("Enter INR:"));
+var ch=parseInt(prompt("Select the curency type you want to conert,then press the sequence:"+"\n"+"1) Dollar"+"\n"+"2) Ruble"+"\n"+"3) Dinar"+"\n"+"4) Yen"+"\n"));
+switch (ch) {
+  case 1:
+     val=Inr/87
+    document.write("<h3>"+"INR:"+Inr+"</h3>"+"\n")
+    document.write("<h3>"+"Dollar:"+val+"</h3>")
+    break;
+  case 2:
+     val=Inr/1.092
+    document.write("<h3>"+"INR:"+Inr+"</h3>"+"\n")
+    document.write("<h3>"+"Ruble:"+val+"</h3>")
+    break;
+  case 3:
+     val=Inr/288
+    document.write("<h3>"+"INR:"+Inr+"</h3>"+"\n")
+    document.write("<h3>"+"Dinar:"+val+"</h3>")
+    break;
+  case 4:
+     val=Inr/0.60
+    document.write("<h3>"+"INR:"+Inr+"</h3>"+"\n")
+    document.write("<h3>"+"Yen:"+val+"</h3>")
+    break;
+  default:
+        document.write("<h3>"+"Choose out option."+"INR:"+Inr+"</h3>"+"\n")
+}
+</script>
+</body>
+</html>

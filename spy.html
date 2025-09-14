@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Sum of Digits</title>
+</head>
+
+<body>
+  <script>
+    var num = parseInt(prompt("Enter a number:"));
+
+    var sum = 0 ,product=1,temp=num;
+    while (num > 0) {
+      var digit = num % 10;
+      sum += digit;
+      product *= digit;
+      num = Math.floor(num / 10);
+      }
+    if(sum == product){
+      document.write("<h2>"+temp+" is Spy Number"+"</h2>");
+    }
+    else{
+      document.write(temp+ " is Not a Spy Number");
+    }    
+  </script>
+</body>
+
+</html>
